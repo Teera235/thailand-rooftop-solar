@@ -5,7 +5,7 @@ Write-Host "🧪 Testing WxTech Weather API" -ForegroundColor Cyan
 Write-Host "=================================================="
 
 # API Configuration
-$apiKey = "pEfaXCQdGHdWpuSbGM0k2CoxnCWToODm26xfs890"
+$apiKey = $env:WXTECH_API_KEY
 $baseUrl = "https://wxtech.weathernews.com/api/v2/global/wx"
 
 # Test locations

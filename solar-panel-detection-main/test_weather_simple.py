@@ -3,6 +3,7 @@
 Simple test for WxTech Weather API using requests
 """
 
+import os
 import requests
 import json
 from datetime import datetime
@@ -11,7 +12,7 @@ def test_wxtech_api():
     """Test WxTech API with direct HTTP calls"""
     
     # API configuration
-    api_key = "pEfaXCQdGHdWpuSbGM0k2CoxnCWToODm26xfs890"
+    api_key = os.environ["WXTECH_API_KEY"]
     base_url = "https://wxtech.weathernews.com/api/v2/global/wx"
     
     # Test locations
