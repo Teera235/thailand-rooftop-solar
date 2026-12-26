@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/images/hero.png" alt="Rooftop solar: solar potential for every building footprint in Thailand" width="100%">
+  <img src="docs/images/bangkok_footprints.jpg" alt="About 10,000 real building footprints in one patch of Bangkok, with roofs over 2,000 square metres in orange" width="100%">
 </p>
+<p align="center"><sub>Real footprints, one patch of Bangkok: 10,272 buildings, 114 of them with roofs over 2,000 m². Every one of these is a roof the map can score.</sub></p>
 
 <p align="center">
   <img alt="FastAPI" src="https://img.shields.io/badge/fastapi-0.109-222222?style=flat-square">
@@ -23,6 +24,8 @@ Most people who ask about rooftop solar want one answer first: is it worth it fo
 This project puts those together on a map. It is a screening tool. It tells you which roofs deserve a closer look, not what to sign.
 
 ## How it works
+
+<img src="docs/images/hero.png" alt="Rooftop solar: solar potential for every building footprint in Thailand" width="100%">
 
 ![From Google Open Buildings through BigQuery and FastAPI to a React map, then a five step calculation. Diagram by the author.](docs/images/architecture.png)
 
